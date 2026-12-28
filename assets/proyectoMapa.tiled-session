@@ -1,0 +1,183 @@
+{
+    "activeFile": "txt de tiles/mapaProyecto.tmx",
+    "expandedProjectPaths": [
+        ".",
+        "txt de tiles"
+    ],
+    "exportAsImage.includeBackgroundColor": true,
+    "file.lastUsedOpenFilter": "Todos los archivos (*)",
+    "fileStates": {
+        "txt de tiles/Trees.tsx": {
+            "scaleInDock": 3,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/agua.tsx": {
+            "scaleInDock": 0.5,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/agua2.tsx": {
+            "scaleInDock": 1.5,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/agua3.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/agua4.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/arbolF2.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/arboles.tsx": {
+            "scaleInDock": 2,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/arbolf.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/arbolitos2.tsx": {
+            "scaleInDock": 2,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/arbustos.tsx": {
+            "scaleInDock": 0.75,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/grama.tsx": {
+            "scaleInDock": 3,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/hongo1.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/hongo10.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/hongo11.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/hongo15.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/hongo8.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/hongo9.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/hongoFlor.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/hongoINtento2.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/hongoIntento.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/hongos12.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/hongos15.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/hongos16.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/hongosIntento3.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/honguito5.tsx": {
+            "scaleInDock": 3,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/honguito6.tsx": {
+            "scaleInDock": 3,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/honguito7.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/honguitos4.tsx": {
+            "scaleInDock": 4,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/mapaProyecto.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 313.66666666666663,
+                "y": 693
+            }
+        },
+        "txt de tiles/minerales1.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/trees2.tsx": {
+            "scaleInDock": 3,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/trees3.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "txt de tiles/trees4.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        }
+    },
+    "last.imagePath": "D:/Users/Asus/Documents/java/proyect3/assets/txt de tiles",
+    "map.height": 50,
+    "map.lastUsedFormat": "tmx",
+    "map.width": 70,
+    "openFiles": [
+        "txt de tiles/mapaProyecto.tmx",
+        "txt de tiles/grama.tsx",
+        "txt de tiles/Trees.tsx",
+        "txt de tiles/trees2.tsx",
+        "txt de tiles/hongoFlor.tsx",
+        "txt de tiles/hongo15.tsx",
+        "txt de tiles/hongos16.tsx",
+        "txt de tiles/arbustos.tsx",
+        "txt de tiles/agua.tsx",
+        "txt de tiles/agua2.tsx",
+        "txt de tiles/agua3.tsx",
+        "txt de tiles/agua4.tsx",
+        "txt de tiles/minerales1.tsx"
+    ],
+    "project": "proyectoMapa.tiled-project",
+    "recentFiles": [
+        "txt de tiles/minerales1.tsx",
+        "txt de tiles/agua4.tsx",
+        "txt de tiles/agua3.tsx",
+        "txt de tiles/agua2.tsx",
+        "txt de tiles/agua.tsx",
+        "txt de tiles/arbustos.tsx",
+        "txt de tiles/hongos16.tsx",
+        "txt de tiles/hongo15.tsx",
+        "txt de tiles/hongoFlor.tsx",
+        "txt de tiles/trees2.tsx",
+        "txt de tiles/Trees.tsx",
+        "txt de tiles/grama.tsx"
+    ],
+    "tileset.lastUsedFormat": "tsx"
+}
